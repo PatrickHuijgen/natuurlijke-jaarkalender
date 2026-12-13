@@ -2,81 +2,80 @@
 
 *Leven in het ritme van de natuur.*
 
-## Onze filosofie
+De Natuurlijke Jaarkalender is ontstaan vanuit een eenvoudige gedachte: tijd hoeft ons niet voortdurend op te jagen. De natuur kent perioden van groei, bloei, verandering en rust. Onze kalender maakt dat ritme zichtbaar en nodigt uit om bewuster te leven, met aandacht voor onszelf en de mensen om ons heen.
 
-De Natuurlijke Jaarkalender is ontstaan vanuit het verlangen om bewuster te leven, dichter bij de natuur en met meer ruimte voor rust, verbondenheid en bezinning.
+## Een jaar in het ritme van de natuur
 
-De kalender volgt de natuur, niet andersom.
+De kalender is een nieuw ontwerp, geïnspireerd door de natuur en gebaseerd op astronomische uitgangspunten. Het is geen herontdekte historische kalender en ook geen religieus systeem.
 
-- **Astronomie als fundament.**
-- **Eenvoud als structuur.**
-- **Symboliek als betekenis.**
-- **Rust als uitgangspunt.**
+- Het natuurlijke jaar begint op de dag van het astronomische begin van de lente, volgens de Nederlandse tijdzone.
+- Het jaar bestaat uit 13 maanden van elk 28 dagen: 52 volledige natuurlijke weken.
+- Iedere maand begint op maandag en eindigt op zondag, volgens de eigen weekindeling.
+- Na de laatste maand volgt de Jaardag, buiten de maanden en weken.
+- Indien nodig komt vóór de Jaardag een Extra dag (schrikkeldag), zodat het volgende jaar weer bij de astronomische lente begint.
+- De gebruikelijke gregoriaanse datum blijft zichtbaar als referentie. De natuurlijke weekdagen kunnen daarvan afwijken.
+- De vier astronomische seizoenen en de maanfasen volgen hun eigen ritme, onafhankelijk van de maandgrenzen.
 
-## Hoe werkt de kalender?
+## De dertien maanden
 
-- 13 maanden van precies 28 dagen.
-- 52 volledige weken.
-- Nieuwjaar op het astronomische begin van de lente.
-- Vier werkelijke astronomische seizoenen.
-- Astronomisch bepaalde maanstanden.
-- Een Jaardag buiten de maanden en weken.
-- Een Extra dag wanneer astronomisch noodzakelijk.
+De maandnamen vertellen samen het verhaal van een levenscyclus. Hun betekenissen zijn symbolisch en vormen geen vaste astronomische seizoensindeling.
 
-## De dertien natuurlijke maanden
-
-| Nr. | Maand | Betekenis |
-|---|---|---|
+| Maand | Naam | Betekenis |
+| --- | --- | --- |
 | 01 | Ontwaken | Een nieuw begin |
 | 02 | Bloesem | Nieuw leven |
-| 03 | Bloei | Groei en ontwikkeling |
+| 03 | Bloei | Ontwikkeling |
 | 04 | Licht | Levenskracht |
-| 05 | Zon | Warmte en genieten |
-| 06 | Vrucht | Rijping en overvloed |
+| 05 | Zon | Genieten |
+| 06 | Vrucht | Rijping |
 | 07 | Oogst | Dankbaarheid |
-| 08 | Blad | Verandering en loslaten |
+| 08 | Blad | Loslaten |
 | 09 | Nevel | Vertragen |
 | 10 | Stilte | Bezinning en geborgenheid |
-| 11 | Rust | Herstel en ontspanning |
-| 12 | Vorst | Geduld en verstilling |
+| 11 | Rust | Herstel |
+| 12 | Vorst | Geduld |
 | 13 | Kiem | Hoop en nieuw leven |
 
-De maandnamen hebben een symbolische betekenis. De astronomische seizoenen verlopen onafhankelijk van de maandgrenzen.
+## Feesten & rituelen
 
-## Onze bijzondere dagen
+De vier natuurlijke feesten vallen op de astronomische seizoensovergangen. De Extra dag en Jaardag sluiten de jaarcyclus af. De betekenissen en rituelen zijn uitnodigingen, geen verplichtingen.
 
-- 🌱 **Lentefeest** — Vernieuwing, groei en een nieuw begin.
-- ☀️ **Lichtfeest** — Leven, genieten en verbondenheid.
-- 🌾 **Oogstfeest** — Dankbaarheid, balans en loslaten.
-- ❄️ **Winterfeest** — Rust, bezinning en terugkeer van het licht.
-- ☆ **Extra dag** — Vrijheid, adempauze en verstilling.
-- ∞ **Jaardag** — Terugblikken, aanvaarden en afscheid nemen.
+### 🌱 Lentefeest — Vernieuwing
+Het begin van de lente en ons natuurlijke nieuwjaar. Na de stilte van de winter ontstaat ruimte voor groei en nieuwe mogelijkheden. Een klein begin is genoeg. Plant samen iets of vertel elkaar waar je naar uitkijkt.
 
-## De kalender-app
+### ☀️ Lichtfeest — Verbondenheid
+De langste dag op het noordelijk halfrond herinnert ons eraan te genieten van het leven zoals het nu is. Eet samen buiten, geniet van het daglicht en maak tijd voor elkaar.
 
-De Natuurlijke Jaarkalender is een Progressive Web App (PWA).
+### 🌾 Oogstfeest — Dankbaarheid
+Bij het begin van de herfst staan we stil bij wat het leven ons heeft gebracht: ervaringen, liefde, herinneringen en persoonlijke groei. Deel tijdens een gezamenlijke maaltijd waarvoor je dankbaar bent.
 
-- Gratis toegankelijk.
-- Geen advertenties.
-- Geen verplichte registratie.
-- Installeerbaar op telefoon en computer.
-- Ondersteuning voor offline gebruik.
-- Natuurlijke en gregoriaanse datumweergave.
+### ❄️ Winterfeest — Bezinning
+De kortste dag markeert het begin van de winter en de geleidelijke terugkeer van het licht. Een moment voor rust, hoop en vertrouwen. Steek kaarsen aan en geef elkaar onverdeelde aandacht.
 
-**Open de kalender:**
+### ☆ Extra dag — Vrijheid
+Alleen in natuurlijke schrikkeljaren. Een symbolisch geschenk van tijd, waarop niets hoeft te worden bereikt. Laat waar mogelijk de agenda leeg en geniet van een adempauze.
 
-https://patrickhuijgen.github.io/natuurlijke-jaarkalender/
+### ∞ Jaardag — Aanvaarding
+De laatste dag van het natuurlijke jaar. We kijken terug op mooie en moeilijke momenten, halen herinneringen op en laten los wat achter ons mag blijven. Morgen begint een nieuwe cyclus.
 
-## Ontwikkeling
+## De app
 
-Versie 2.2 — december 2026
+Versie 2.4 biedt:
 
-Dit project is in ontwikkeling. De astronomische gegevens en functionaliteiten worden verder gecontroleerd en verbeterd.
+- Een rustige dagelijkse weergave met de natuurlijke datum als uitgangspunt.
+- De gebruikelijke datum in kleine letters en instelbare aanvullende datumweergaven.
+- Maand- en jaaroverzichten met seizoenskleuren.
+- Datumomrekening, maanfasen en astronomische feestmomenten.
+- Een afzonderlijk overzicht **Feesten & rituelen**, met uitklapbare verhalen, vieringssuggesties en bezinningsvragen.
+- De Extra dag en Jaardag buiten de normale maandindeling.
+- Installatie als webapp op geschikte telefoons en computers, met ondersteuning voor offline gebruik na de eerste succesvolle online laadbeurt.
 
-De kalender is een nieuw ontwerp, geïnspireerd op natuurlijke cycli en historische kalendertradities.
+**[Open de Natuurlijke Jaarkalender](https://patrickhuijgen.github.io/natuurlijke-jaarkalender/)**
 
----
+## Ontwikkeling en nauwkeurigheid
 
-**Niet alleen een andere manier om de tijd te meten, maar vooral een bewustere manier om de tijd te beleven.**
+Versie 2.4 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.
 
-Ontwikkeld door Patrick Huijgen, met ondersteuning van ChatGPT.
+Het doel is niet om de gebruikelijke kalender af te schaffen, maar om een eenvoudige, betekenisvolle aanvulling te bieden.
+
+**Astronomie als fundament. Eenvoud als structuur. Symboliek als betekenis. Rust als uitgangspunt.**
