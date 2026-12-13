@@ -9,11 +9,11 @@ De Natuurlijke Jaarkalender is ontstaan vanuit een eenvoudige gedachte: tijd hoe
 De kalender is een nieuw ontwerp, geïnspireerd door de natuur en gebaseerd op astronomische uitgangspunten. Het is geen herontdekte historische kalender en ook geen religieus systeem.
 
 - Het natuurlijke jaar begint op de dag van het astronomische begin van de lente, volgens de Nederlandse tijdzone.
-- Het jaar bestaat uit 13 maanden van elk 28 dagen: 52 volledige natuurlijke weken.
-- Iedere maand begint op maandag en eindigt op zondag, volgens de eigen weekindeling.
-- Na de laatste maand volgt de Jaardag, buiten de maanden en weken.
+- Het jaar bestaat uit 13 maanden van elk 28 dagen: 52 perioden van zeven dagen.
+- Iedere maand wordt weergegeven in vier gelijke rijen van zeven dagen, zonder eigen weekdagnamen. De vertrouwde maandag tot en met zondag blijven ononderbroken doorlopen.
+- Na de laatste maand volgt de Jaardag, buiten de 13 maanden en hun vier rijen.
 - Indien nodig komt vóór de Jaardag een Extra dag (schrikkeldag), zodat het volgende jaar weer bij de astronomische lente begint.
-- De gebruikelijke gregoriaanse datum blijft zichtbaar als referentie. De natuurlijke weekdagen kunnen daarvan afwijken.
+- De gebruikelijke gregoriaanse datum blijft zichtbaar als referentie, inclusief de vertrouwde weekdag. Er is geen tweede weekdagindeling. De perioden van zeven dagen zijn een gekozen structuur, geen exacte astronomische cyclus.
 - De vier astronomische seizoenen en de maanfasen volgen hun eigen ritme, onafhankelijk van de maandgrenzen.
 
 ## De dertien maanden
@@ -60,11 +60,11 @@ De laatste dag van het natuurlijke jaar. We kijken terug op mooie en moeilijke m
 
 ## De app
 
-Versie 2.5 biedt:
+Versie 2.7 biedt:
 
 - Een rustige dagelijkse weergave met de natuurlijke datum als uitgangspunt.
-- De gebruikelijke datum in kleine letters en instelbare aanvullende datumweergaven.
-- Maand- en jaaroverzichten met seizoenskleuren.
+- De gebruikelijke datum in kleine letters en instelbare aanvullende datumweergaven. Bij de volledige datum staat de vertrouwde weekdag.
+- Maand- en jaaroverzichten met seizoenskleuren en een knop **Vandaag** om direct terug te keren naar de actuele datum.
 - Datumomrekening, maanfasen en astronomische feestmomenten.
 - Een afzonderlijk overzicht **Feesten & rituelen**, met uitklapbare verhalen, vieringssuggesties en bezinningsvragen.
 - Een onderdeel **Over de kalender**, met deze volledige uitleg, ook offline.
@@ -75,7 +75,7 @@ Versie 2.5 biedt:
 
 ## Ontwikkeling en nauwkeurigheid
 
-Versie 2.5 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.
+Versie 2.7 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.
 
 Het doel is niet om de gebruikelijke kalender af te schaffen, maar om een eenvoudige, betekenisvolle aanvulling te bieden.
 
