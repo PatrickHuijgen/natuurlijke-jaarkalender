@@ -60,13 +60,14 @@ De laatste dag van het natuurlijke jaar. We kijken terug op mooie en moeilijke m
 
 ## De app
 
-Versie 2.4 biedt:
+Versie 2.5 biedt:
 
 - Een rustige dagelijkse weergave met de natuurlijke datum als uitgangspunt.
 - De gebruikelijke datum in kleine letters en instelbare aanvullende datumweergaven.
 - Maand- en jaaroverzichten met seizoenskleuren.
 - Datumomrekening, maanfasen en astronomische feestmomenten.
 - Een afzonderlijk overzicht **Feesten & rituelen**, met uitklapbare verhalen, vieringssuggesties en bezinningsvragen.
+- Een onderdeel **Over de kalender**, met deze volledige uitleg, ook offline.
 - De Extra dag en Jaardag buiten de normale maandindeling.
 - Installatie als webapp op geschikte telefoons en computers, met ondersteuning voor offline gebruik na de eerste succesvolle online laadbeurt.
 
@@ -74,7 +75,7 @@ Versie 2.4 biedt:
 
 ## Ontwikkeling en nauwkeurigheid
 
-Versie 2.4 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.
+Versie 2.5 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.
 
 Het doel is niet om de gebruikelijke kalender af te schaffen, maar om een eenvoudige, betekenisvolle aanvulling te bieden.
 

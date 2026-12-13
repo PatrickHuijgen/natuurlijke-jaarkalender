@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#294b39"><link rel="icon" href="icon.png"><title>Natuurlijke Jaarkalender · Proefversie 2.4</title><style>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#294b39"><link rel="icon" href="icon.png"><title>Natuurlijke Jaarkalender · Proefversie 2.5</title><style>
 :root{--ink:#294b39;--muted:#647369;--paper:#f6f2e7;--gold:#ab8c50;--line:#ded8c8;--lente:#e2edda;--zomer:#f5e8bd;--herfst:#f1dfcf;--winter:#dce9f0}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px system-ui,sans-serif}main{max-width:570px;margin:auto;padding:16px 14px 28px}header{display:flex;align-items:center;gap:12px;padding:4px 0 14px;border-bottom:1px solid #cbb98e}header svg{flex:none}h1,h2,h3{font-family:Georgia,serif;margin:0;font-weight:normal}h1{font-size:23px}small,.muted{color:var(--muted);font-size:12px}.hero{text-align:center;padding:17px 0 14px}.hero h2{font-size:clamp(28px,7vw,39px);margin:3px 0 4px}.tag{display:inline-block;padding:4px 11px;border-radius:20px;margin-top:8px;font-size:12px}.card{background:#fffcf5;border:1px solid var(--line);border-radius:16px;padding:13px;margin:0 0 12px}.nav{display:flex;align-items:center;justify-content:space-between;text-align:center;gap:6px}.nav h2{font-size:23px}.nav button,button.action{border:1px solid var(--line);background:#fffaf0;color:var(--ink);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}.nav button{font-size:22px;min-width:37px}.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px}.wd{text-align:center;color:var(--muted);font-size:11px;padding:4px 0}.day{color:#294438;border:1px solid transparent;min-width:0;min-height:60px;border-radius:8px;text-align:center;padding:5px 1px 3px;cursor:pointer;display:flex;align-items:center;flex-direction:column;gap:2px}.day strong{font: bold 18px Georgia,serif}.day small{font-size:10px;white-space:nowrap;color:inherit;opacity:.85}.day .symbols{font-size:12px;line-height:14px;min-height:14px}.day.selected{outline:2px solid #9a814c;outline-offset:-2px}.day.today{background:#294b39;color:white}.day.special{grid-column:span 7;padding:15px;min-height:80px}.legend{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-size:10px;margin-top:12px;color:var(--muted)}.legend span{display:inline-flex;align-items:center;gap:4px}.dot{width:10px;height:10px;border-radius:3px;display:inline-block;border:1px solid #b8b2a1}.detail{border-top:1px solid var(--line);padding:11px 1px 0;margin-top:12px;line-height:1.55}.detail strong{font-size:14px}.eyebrow{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}.event{display:grid;grid-template-columns:33px 1fr;gap:9px;align-items:start;padding:9px 0;border-top:1px solid var(--line)}.event:first-of-type{border-top:0}.event b{font-size:14px}.event p{font-size:13px;margin:5px 0;line-height:1.5}.event .symbol{font-size:24px;text-align:center}details summary{cursor:pointer;color:var(--ink);font-size:13px;margin:7px 0}details p{color:#4b5c50}h3{font-size:21px;margin:3px 0 8px}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.controls input{font:inherit;color:var(--ink);background:#fffaf0;border:1px solid var(--line);border-radius:8px;padding:8px;min-width:0;flex:1}.footer{font-size:11px;color:var(--muted);line-height:1.5;margin:12px 4px}.season-lente{background:var(--lente)}.season-zomer{background:var(--zomer)}.season-herfst{background:var(--herfst)}.season-winter{background:var(--winter)}@media print{body{background:white}main{max-width:none}button.action,.controls,.nav button{display:none}.day{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 .hero{padding:14px 0}.hero h2{margin:4px 0;font-size:clamp(30px,8vw,42px);font-variant-numeric:tabular-nums}.hero #todayName{font:22px Georgia,serif;margin:3px 0 7px}.hero #todayName:empty{display:none}.switch{display:flex;gap:3px;background:#eae5d8;border:1px solid #ded8c8;padding:3px;border-radius:12px;margin:12px auto 0;max-width:380px}.switch button{flex:1;padding:8px 4px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:12px;cursor:pointer}.switch button[aria-pressed=true]{background:#fffcf5;box-shadow:0 1px 3px #294b3920;font-weight:650}.yeargrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}.monthtile{font:inherit;text-align:left;background:#fffaf0;border:1px solid var(--line);border-radius:11px;padding:10px;cursor:pointer;color:var(--ink);min-width:0}.monthtile.current{border:2px solid #294b39;padding:9px}.monthtile .top{display:flex;align-items:center;gap:6px;margin-bottom:3px}.monthtile .num{font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted)}.monthtile .name{font-weight:650;font-size:12px;overflow-wrap:anywhere}.monthtile small{font-size:10px;display:block;margin:4px 0}.monthtile .strip{display:flex;height:5px;border-radius:3px;overflow:hidden;margin-top:7px}.monthtile .strip i{flex:1}.monthtile.specialtile{grid-column:span 2}.yeargrid .sym{font-size:16px}.sectionnote{font-size:12px;color:var(--muted);margin:7px 0;line-height:1.45}button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}@media print{.switch{display:none}}
@@ -7,7 +7,132 @@
 .hero{padding:15px 0 16px}.hero h2{font-size:clamp(34px,8.5vw,46px);line-height:1.15;margin:6px 0}.hero .natural-year{font-size:14px;color:var(--ink)}.hero .month-count{font-size:11px;color:var(--muted);margin:3px 0 10px}.hero #todayGreg{font-size:12px;line-height:1.5}.hero #todayName{font:12px system-ui,sans-serif;color:var(--muted);margin:5px 0}.hero .meaning{font:italic 14px Georgia,serif;margin:9px 0 0;color:var(--muted)}.hero .tag{margin-top:7px}.settings-toggle{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px;color:var(--ink);cursor:pointer;flex:none;display:grid;place-items:center}.settings-toggle svg{width:20px;height:20px}.settings-panel{margin-top:12px}.settings-panel label{display:flex;align-items:center;gap:9px;padding:9px 0;cursor:pointer}.settings-panel input{accent-color:var(--ink);width:17px;height:17px}.settings-panel[hidden],[hidden]{display:none!important}.day.today{background:#294b39;color:white}.day.today.selected{outline-color:#ab8c50}.day.today .symbols{color:white}.nav small{display:block}.day small{font-size:10px}.hero .eyebrow{letter-spacing:1px}.greg-label{font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin-top:4px}@media print{.settings-toggle,.settings-panel{display:none!important}} 
 
 .feast-list{margin-top:12px;display:grid;gap:8px}.feast-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fffcf5}.feast-item summary{display:grid;grid-template-columns:32px minmax(0,1fr) 15px;align-items:center;gap:9px;padding:12px;margin:0;list-style:none}.feast-item summary::-webkit-details-marker{display:none}.feast-item summary:after{content:'+';font-size:20px;text-align:center;color:var(--muted)}.feast-item[open] summary:after{content:'−'}.feast-icon{font-size:24px;text-align:center}.feast-item .feast-name{font:20px Georgia,serif;display:block}.feast-item .feast-date{display:block;font-size:12px;margin-top:3px;color:var(--ink)}.feast-item .feast-greg{display:block;font-size:11px;color:var(--muted);margin-top:2px}.feast-item .feast-theme{display:block;font-size:12px;margin-top:5px;font-style:italic}.feast-story{padding:0 15px 15px;line-height:1.6}.feast-story p{font-size:14px;margin:10px 0}.feast-story h4{font-size:12px;letter-spacing:.5px;margin:15px 0 0}.feast-story .question{font:italic 16px Georgia,serif;color:var(--ink);border-left:2px solid var(--gold);padding-left:12px;margin:15px 0}.feast-story .action{font-size:12px}.feast-neutral{background:#eee7d7}.feast-status{font-size:10px;display:block;color:var(--muted);margin-top:3px}.feast-link{display:inline-block;margin-top:6px;color:var(--ink);text-underline-offset:3px;font-size:12px}.feast-nav .nav h2{font-size:22px}@media print{.feast-item{break-inside:avoid}.feast-story .action,.feast-link{display:none}}
-</style></head><body><main><header><svg width="41" height="41" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#294b39"/><circle cx="24" cy="24" r="18" stroke="#d5bb7b" fill="none"/><circle cx="24" cy="17" r="6" fill="#d5bb7b"/><path d="M24 37Q8 31 12 23Q23 24 24 37M24 37Q40 31 36 23Q25 24 24 37" fill="#a4bd91"/></svg><div><h1>Natuurlijke Jaarkalender</h1><small>Leven in het ritme van de natuur · Proefversie 2.4</small></div><button class="settings-toggle" id="settingsToggle" aria-label="Instellingen" aria-expanded="false" aria-controls="settingsPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="8"/></svg></button></header><section class="card settings-panel" id="settingsPanel" hidden><h3>Datumweergave</h3><p class="sectionnote">De natuurlijke datum blijft altijd voorop staan. Kies welke extra informatie je wilt zien.</p><label><input type="checkbox" id="settingMonth" checked> Toon maandnummer</label><label><input type="checkbox" id="settingNumeric"> Toon numerieke datum als extra</label><button class="action" id="closeSettings">Gereed</button></section><div class="hero"><div class="eyebrow">Vandaag · natuurlijke datum</div><h2 id="todayLabel"></h2><div class="natural-year" id="todayYear"></div><div class="month-count" id="todayMonth"></div><div id="todayName" hidden></div><div class="greg-label">Gebruikelijke datum</div><div class="muted" id="todayGreg"></div><span class="tag" id="season"></span><div class="meaning" id="todayMeaning"></div></div><section class="card" id="monthCard"><div class="nav"><button id="prev" aria-label="Vorige maand">‹</button><div><div class="eyebrow" id="monthNo"></div><h2 id="heading"></h2><small id="range"></small><div class="monthmeaning" id="monthMeaning"></div></div><button id="next" aria-label="Volgende maand">›</button></div><div class="sectionnote" id="weekNote" style="text-align:center;margin:10px 0 0;font-size:10px">Natuurlijke weekdagen</div><div class="grid" id="grid"></div><div class="legend" id="legend"></div><div class="detail" id="detail"></div></section><section class="card" id="nextFest"></section><section class="card feast-nav" id="feastCard"><div class="nav"><button id="feastPrev" aria-label="Feesten vorig jaar">‹</button><div><div class="eyebrow" id="feastYear"></div><h2>Feesten &amp; rituelen</h2></div><button id="feastNext" aria-label="Feesten volgend jaar">›</button></div><p class="sectionnote">Vier keerpunten van de natuur en de bijzondere dagen tussen twee jaren. Open een feest voor het verhaal, de betekenis en een eenvoudig ritueel. Niets is verplicht.</p><div id="feastList" class="feast-list"></div></section><section class="card" id="yearCard"><div class="nav"><button id="yearPrev" aria-label="Vorig jaar">‹</button><div><div class="eyebrow">13 maanden</div><h2 id="yearHeading"></h2></div><button id="yearNext" aria-label="Volgend jaar">›</button></div><p class="sectionnote">Tik op een maand om die te openen. De namen vertellen het verhaal van het leven; de kleuren volgen de astronomische seizoenen, onafhankelijk van de maandnamen.</p><div class="yeargrid" id="yearGrid"></div></section><section class="card"><h3>Bijzondere momenten</h3><div id="events"></div></section><section class="card"><h3>Datum opzoeken</h3><div class="controls"><input id="convert" type="date" min="2025-03-20" max="2041-03-19" aria-label="Gebruikelijke datum"><button class="action" id="jump">Ga naar datum</button><button class="action" id="goToday">Vandaag</button></div><small id="message"></small></section><div class="footer">Grote cijfers: natuurlijke datum. Kleine cijfers: gebruikelijke datum. De weekkolommen zijn de vaste natuurlijke week, niet de gebruikelijke weekdag. Seizoenskleuren veranderen op de Nederlandse kalenderdag van de astronomische overgang. Proefversie 2.4 · Astronomische gegevens uit de bestaande dataset (natuurlijke jaren 2025–2040), nog niet volledig opnieuw gecontroleerd.</div></main><script src="data.js"></script><script>
+
+.about-entry{display:flex;justify-content:center;margin:10px 0 0}.about-open{display:inline-flex;align-items:center;gap:7px;background:transparent;border:1px solid var(--line);border-radius:20px;padding:8px 15px;color:var(--ink);font:inherit;cursor:pointer}.about-open:hover{background:#e8e4d7}.about-dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);padding:0;width:min(570px,calc(100% - 24px));max-height:88vh;max-height:88dvh;overflow:auto;box-shadow:0 12px 50px #192e2240}.about-dialog::backdrop{background:#192e2270}.about-bar{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px 17px;z-index:1;gap:12px}.about-bar h2{font-size:21px}.about-close{border:1px solid var(--line);background:#fffcf5;color:var(--ink);border-radius:9px;padding:9px 13px;font:inherit;cursor:pointer;flex:none}.about-content{padding:20px 18px 26px;line-height:1.65;font-size:14px;overflow-wrap:anywhere}.about-content h2{font-size:22px;border-top:1px solid var(--line);padding-top:18px;margin:24px 0 10px}.about-content h3{font-size:18px;margin:19px 0 5px}.about-content .about-intro{font-size:25px;margin:0 0 8px}.about-content p{margin:0 0 13px}.about-content ul{padding-left:20px;margin:8px 0 15px}.about-content li{margin:5px 0}.about-content a{color:var(--ink);text-underline-offset:3px}.about-table{overflow-x:auto}.about-content table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}.about-content th,.about-content td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.about-content th{background:#e6eadc}.about-content tbody tr:nth-child(even){background:#efebdf}.about-end{display:flex;justify-content:center;padding-top:8px}body:has(.about-dialog[open]){overflow:hidden}
+</style></head><body><main><header><svg width="41" height="41" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#294b39"/><circle cx="24" cy="24" r="18" stroke="#d5bb7b" fill="none"/><circle cx="24" cy="17" r="6" fill="#d5bb7b"/><path d="M24 37Q8 31 12 23Q23 24 24 37M24 37Q40 31 36 23Q25 24 24 37" fill="#a4bd91"/></svg><div><h1>Natuurlijke Jaarkalender</h1><small>Leven in het ritme van de natuur · Proefversie 2.5</small></div><button class="settings-toggle" id="settingsToggle" aria-label="Instellingen" aria-expanded="false" aria-controls="settingsPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="8"/></svg></button></header><div class="about-entry"><button type="button" class="about-open" id="aboutOpen" aria-haspopup="dialog" aria-controls="aboutDialog">ⓘ Over de kalender</button></div><section class="card settings-panel" id="settingsPanel" hidden><h3>Datumweergave</h3><p class="sectionnote">De natuurlijke datum blijft altijd voorop staan. Kies welke extra informatie je wilt zien.</p><label><input type="checkbox" id="settingMonth" checked> Toon maandnummer</label><label><input type="checkbox" id="settingNumeric"> Toon numerieke datum als extra</label><button class="action" id="closeSettings">Gereed</button></section><div class="hero"><div class="eyebrow">Vandaag · natuurlijke datum</div><h2 id="todayLabel"></h2><div class="natural-year" id="todayYear"></div><div class="month-count" id="todayMonth"></div><div id="todayName" hidden></div><div class="greg-label">Gebruikelijke datum</div><div class="muted" id="todayGreg"></div><span class="tag" id="season"></span><div class="meaning" id="todayMeaning"></div></div><section class="card" id="monthCard"><div class="nav"><button id="prev" aria-label="Vorige maand">‹</button><div><div class="eyebrow" id="monthNo"></div><h2 id="heading"></h2><small id="range"></small><div class="monthmeaning" id="monthMeaning"></div></div><button id="next" aria-label="Volgende maand">›</button></div><div class="sectionnote" id="weekNote" style="text-align:center;margin:10px 0 0;font-size:10px">Natuurlijke weekdagen</div><div class="grid" id="grid"></div><div class="legend" id="legend"></div><div class="detail" id="detail"></div></section><section class="card" id="nextFest"></section><section class="card feast-nav" id="feastCard"><div class="nav"><button id="feastPrev" aria-label="Feesten vorig jaar">‹</button><div><div class="eyebrow" id="feastYear"></div><h2>Feesten &amp; rituelen</h2></div><button id="feastNext" aria-label="Feesten volgend jaar">›</button></div><p class="sectionnote">Vier keerpunten van de natuur en de bijzondere dagen tussen twee jaren. Open een feest voor het verhaal, de betekenis en een eenvoudig ritueel. Niets is verplicht.</p><div id="feastList" class="feast-list"></div></section><section class="card" id="yearCard"><div class="nav"><button id="yearPrev" aria-label="Vorig jaar">‹</button><div><div class="eyebrow">13 maanden</div><h2 id="yearHeading"></h2></div><button id="yearNext" aria-label="Volgend jaar">›</button></div><p class="sectionnote">Tik op een maand om die te openen. De namen vertellen het verhaal van het leven; de kleuren volgen de astronomische seizoenen, onafhankelijk van de maandnamen.</p><div class="yeargrid" id="yearGrid"></div></section><section class="card"><h3>Bijzondere momenten</h3><div id="events"></div></section><section class="card"><h3>Datum opzoeken</h3><div class="controls"><input id="convert" type="date" min="2025-03-20" max="2041-03-19" aria-label="Gebruikelijke datum"><button class="action" id="jump">Ga naar datum</button><button class="action" id="goToday">Vandaag</button></div><small id="message"></small></section><div class="footer">Grote cijfers: natuurlijke datum. Kleine cijfers: gebruikelijke datum. De weekkolommen zijn de vaste natuurlijke week, niet de gebruikelijke weekdag. Seizoenskleuren veranderen op de Nederlandse kalenderdag van de astronomische overgang. Proefversie 2.5 · Astronomische gegevens uit de bestaande dataset (natuurlijke jaren 2025–2040), nog niet volledig opnieuw gecontroleerd.</div></main><dialog class="about-dialog" id="aboutDialog" aria-labelledby="aboutTitle"><div class="about-bar"><h2 id="aboutTitle">Over de kalender</h2><button type="button" class="about-close" id="aboutClose" autofocus>Sluiten</button></div><article class="about-content"><h3 class="about-intro">🌿 Natuurlijke Jaarkalender</h3>
+<p><em>Leven in het ritme van de natuur.</em></p>
+<p>De Natuurlijke Jaarkalender is ontstaan vanuit een eenvoudige gedachte: tijd hoeft ons niet voortdurend op te jagen. De natuur kent perioden van groei, bloei, verandering en rust. Onze kalender maakt dat ritme zichtbaar en nodigt uit om bewuster te leven, met aandacht voor onszelf en de mensen om ons heen.</p>
+<h2>Een jaar in het ritme van de natuur</h2>
+<p>De kalender is een nieuw ontwerp, geïnspireerd door de natuur en gebaseerd op astronomische uitgangspunten. Het is geen herontdekte historische kalender en ook geen religieus systeem.</p>
+<ul>
+<li>Het natuurlijke jaar begint op de dag van het astronomische begin van de lente, volgens de Nederlandse tijdzone.</li>
+<li>Het jaar bestaat uit 13 maanden van elk 28 dagen: 52 volledige natuurlijke weken.</li>
+<li>Iedere maand begint op maandag en eindigt op zondag, volgens de eigen weekindeling.</li>
+<li>Na de laatste maand volgt de Jaardag, buiten de maanden en weken.</li>
+<li>Indien nodig komt vóór de Jaardag een Extra dag (schrikkeldag), zodat het volgende jaar weer bij de astronomische lente begint.</li>
+<li>De gebruikelijke gregoriaanse datum blijft zichtbaar als referentie. De natuurlijke weekdagen kunnen daarvan afwijken.</li>
+<li>De vier astronomische seizoenen en de maanfasen volgen hun eigen ritme, onafhankelijk van de maandgrenzen.</li>
+</ul>
+<h2>De dertien maanden</h2>
+<p>De maandnamen vertellen samen het verhaal van een levenscyclus. Hun betekenissen zijn symbolisch en vormen geen vaste astronomische seizoensindeling.</p>
+<div class="about-table"><table>
+<thead>
+<tr>
+<th>Maand</th>
+<th>Naam</th>
+<th>Betekenis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Ontwaken</td>
+<td>Een nieuw begin</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Bloesem</td>
+<td>Nieuw leven</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Bloei</td>
+<td>Ontwikkeling</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Licht</td>
+<td>Levenskracht</td>
+</tr>
+<tr>
+<td>05</td>
+<td>Zon</td>
+<td>Genieten</td>
+</tr>
+<tr>
+<td>06</td>
+<td>Vrucht</td>
+<td>Rijping</td>
+</tr>
+<tr>
+<td>07</td>
+<td>Oogst</td>
+<td>Dankbaarheid</td>
+</tr>
+<tr>
+<td>08</td>
+<td>Blad</td>
+<td>Loslaten</td>
+</tr>
+<tr>
+<td>09</td>
+<td>Nevel</td>
+<td>Vertragen</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Stilte</td>
+<td>Bezinning en geborgenheid</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Rust</td>
+<td>Herstel</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Vorst</td>
+<td>Geduld</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Kiem</td>
+<td>Hoop en nieuw leven</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Feesten &amp; rituelen</h2>
+<p>De vier natuurlijke feesten vallen op de astronomische seizoensovergangen. De Extra dag en Jaardag sluiten de jaarcyclus af. De betekenissen en rituelen zijn uitnodigingen, geen verplichtingen.</p>
+<h3>🌱 Lentefeest — Vernieuwing</h3>
+<p>Het begin van de lente en ons natuurlijke nieuwjaar. Na de stilte van de winter ontstaat ruimte voor groei en nieuwe mogelijkheden. Een klein begin is genoeg. Plant samen iets of vertel elkaar waar je naar uitkijkt.</p>
+<h3>☀️ Lichtfeest — Verbondenheid</h3>
+<p>De langste dag op het noordelijk halfrond herinnert ons eraan te genieten van het leven zoals het nu is. Eet samen buiten, geniet van het daglicht en maak tijd voor elkaar.</p>
+<h3>🌾 Oogstfeest — Dankbaarheid</h3>
+<p>Bij het begin van de herfst staan we stil bij wat het leven ons heeft gebracht: ervaringen, liefde, herinneringen en persoonlijke groei. Deel tijdens een gezamenlijke maaltijd waarvoor je dankbaar bent.</p>
+<h3>❄️ Winterfeest — Bezinning</h3>
+<p>De kortste dag markeert het begin van de winter en de geleidelijke terugkeer van het licht. Een moment voor rust, hoop en vertrouwen. Steek kaarsen aan en geef elkaar onverdeelde aandacht.</p>
+<h3>☆ Extra dag — Vrijheid</h3>
+<p>Alleen in natuurlijke schrikkeljaren. Een symbolisch geschenk van tijd, waarop niets hoeft te worden bereikt. Laat waar mogelijk de agenda leeg en geniet van een adempauze.</p>
+<h3>∞ Jaardag — Aanvaarding</h3>
+<p>De laatste dag van het natuurlijke jaar. We kijken terug op mooie en moeilijke momenten, halen herinneringen op en laten los wat achter ons mag blijven. Morgen begint een nieuwe cyclus.</p>
+<h2>De app</h2>
+<p>Versie 2.5 biedt:</p>
+<ul>
+<li>Een rustige dagelijkse weergave met de natuurlijke datum als uitgangspunt.</li>
+<li>De gebruikelijke datum in kleine letters en instelbare aanvullende datumweergaven.</li>
+<li>Maand- en jaaroverzichten met seizoenskleuren.</li>
+<li>Datumomrekening, maanfasen en astronomische feestmomenten.</li>
+<li>Een afzonderlijk overzicht <strong>Feesten &amp; rituelen</strong>, met uitklapbare verhalen, vieringssuggesties en bezinningsvragen.</li>
+<li>Een onderdeel <strong>Over de kalender</strong>, met deze volledige uitleg, ook offline.</li>
+<li>De Extra dag en Jaardag buiten de normale maandindeling.</li>
+<li>Installatie als webapp op geschikte telefoons en computers, met ondersteuning voor offline gebruik na de eerste succesvolle online laadbeurt.</li>
+</ul>
+<p><strong><a href="https://patrickhuijgen.github.io/natuurlijke-jaarkalender/">Open de Natuurlijke Jaarkalender</a></strong></p>
+<h2>Ontwikkeling en nauwkeurigheid</h2>
+<p>Versie 2.5 — december 2026. Het project bevindt zich in de testfase. De app gebruikt vooraf berekende astronomische gegevens voor de natuurlijke jaren 2025 t/m 2040. De dataset moet nog volledig worden gevalideerd; de kalender is nog geen officieel of wetenschappelijk gevalideerd kalendersysteem. De seizoenskleuren geven de overgangsdag aan; de astronomische tijdstippen worden afzonderlijk weergegeven.</p>
+<p>Het doel is niet om de gebruikelijke kalender af te schaffen, maar om een eenvoudige, betekenisvolle aanvulling te bieden.</p>
+<p><strong>Astronomie als fundament. Eenvoud als structuur. Symboliek als betekenis. Rust als uitgangspunt.</strong></p>
+<div class="about-end"><button type="button" class="about-close" id="aboutCloseEnd">Terug naar kalender</button></div></article></dialog><script>(()=>{const d=document.getElementById('aboutDialog'),open=document.getElementById('aboutOpen');open.addEventListener('click',()=>{d.showModal();d.scrollTop=0;});for(const id of ['aboutClose','aboutCloseEnd'])document.getElementById(id).addEventListener('click',()=>d.close());d.addEventListener('close',()=>open.focus({preventScroll:true}));})();</script><script src="data.js"></script><script>
 const M=['Ontwaken','Bloesem','Bloei','Licht','Zon','Vrucht','Oogst','Blad','Nevel','Stilte','Rust','Vorst','Kiem'];
 const meanings=['Een nieuw begin','Nieuw leven','Groei en ontwikkeling','Energie en levenskracht','Warmte en genieten','Rijping en overvloed','Dankbaarheid','Verandering en loslaten','Vertragen','Bezinning en geborgenheid','Herstel en ontspanning','Geduld en verstilling','Hoop en nieuw leven'];
 const info={Lentefeest:['🌱','Vernieuwing, groei en een nieuw begin.','De lente begint. Dag en nacht zijn ongeveer even lang.','Plant samen iets, ga naar buiten en vertel elkaar waar je naar uitkijkt.'],Lichtfeest:['☀️','Leven, genieten en verbondenheid.','De langste dag van het jaar op het noordelijk halfrond.','Eet samen buiten en geniet van het daglicht en elkaars gezelschap.'],Oogstfeest:['🌾','Dankbaarheid, balans en loslaten.','De astronomische herfst begint; dag en nacht zijn ongeveer even lang.','Maak een maaltijd met seizoensproducten en deel iets waarvoor je dankbaar bent.'],Winterfeest:['❄️','Rust, bezinning en terugkeer van het licht.','De kortste dag en langste nacht. Vanaf dit keerpunt neemt het daglicht weer toe.','Steek samen kaarsen aan, leg de telefoons weg en neem de tijd voor elkaar.'], 'Extra dag':['☆','Adempauze en vrijheid.','Een astronomisch noodzakelijke correctiedag buiten de maanden en weken.','Laat de agenda waar mogelijk leeg.'],Jaardag:['∞','Terugblikken, aanvaarden en loslaten.','De laatste dag van het natuurlijke jaar, buiten de maanden en weken.','Bekijk foto’s, haal herinneringen op en neem bewust afscheid van het jaar.']};
